@@ -57,4 +57,4 @@ jobs:
           app-name: 'HR-Server'
           slot-name: 'Production'
           package: .
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_97FE98BC040C465B8CA5268E88B1E2CA }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_CBD0EC23DFAB47BBB02E89C4F7C01098 }}
